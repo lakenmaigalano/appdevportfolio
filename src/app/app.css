@@ -1,0 +1,36 @@
+:root {
+  --primary: #0078ff;
+}
+
+* { box-sizing: border-box; }
+body, html { margin: 0; font-family: Inter, system-ui, Arial, sans-serif; }
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background: var(--primary);
+  color: white;
+}
+
+.nav-links { list-style: none; display: flex; gap: 12px; margin: 0; padding: 0; }
+.nav-links a { color: white; text-decoration: none; font-weight: 600; }
+
+.container { padding: 24px; max-width: 1200px; margin: 0 auto; }
+
+
+.navbar{
+  background-color: whitesmoke;
+  border-bottom: 2px solid #0078ff;
+}
+
+.logo{
+  color: #0078ff;
+  font-weight: 600;
+}
+
+.nav-links li a{
+   color: #0078ff;
+   font-weight: 600;
+}
