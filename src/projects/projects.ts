@@ -66,7 +66,7 @@ export class Projects {
     {
       title: 'APPDEV Angular with Firebase Demonstration with Student Management System',
       description: 'A demonstration project showcasing Angular connected to Firebase, featuring a student management system with CRUD operations.',
-      link: 'https://lakenmaigalano.github.io/LakenMaiGalano_APPDEV1_FG/'
+      link: 'https://lakenmaigalano.github.io/galano_appdevFinals/'
     },
     {
       title: 'Clinic Management System Using Angular and Firebase',
@@ -76,7 +76,7 @@ export class Projects {
     {
       title: 'Municipal Disaster Response Information System Using Angular and Firebase Scenario',
       description: 'A disaster response information system built with Angular and Firebase, designed to manage reports, responders, and real-time disaster updates.',
-      link: 'https://lakenmaigalano.github.io/LakenMaiGalano_APPDEV1_FG/'
+      link: 'https://lakenmaigalano.github.io/galanolab3Finals/'
     }
 
   ];
